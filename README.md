@@ -124,10 +124,5 @@ Deployment is handled by Render, not by a step in the workflow file. Render's Au
 
 This was verified by pushing a broken commit on purpose: CI turned red, Render did not deploy it, and the live site kept the previous version.
 
-## Author
-
-**Rupinder Singh**
-
 - GitHub: [1313rupinder](https://github.com/1313rupinder)
 - LinkedIn: [rupinder1313](https://www.linkedin.com/in/rupinder1313)
-- 
